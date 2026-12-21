@@ -1,6 +1,6 @@
 {
   "format": 12,
-  "version": "26.4",
+  "version": "26.4.1",
   "loader": "fabric",
   "no_download": true,
   "mods": {
@@ -11,7 +11,19 @@
       "title": "Continuity",
       "slug": "continuity",
       "dependency": false,
-      "version": null
+      "version": {
+        "depends_on": [
+          "P7dR8mSH"
+        ],
+        "upload_date": "2026-09-16T03:20:55.014943Z",
+        "version_name": "3.0.1+26.3",
+        "game_version": "26.4.1",
+        "hash": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+        "filesize": 1002033,
+        "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+        "id": "Jt2sCWTQ",
+        "lock": false
+      }
     },
     "1bokaNcj": {
       "source": {
@@ -24,13 +36,13 @@
         "depends_on": [
           "P7dR8mSH"
         ],
-        "upload_date": "2026-12-08T10:21:29.105776Z",
-        "version_name": "fabric-26.4-26.6.3",
-        "game_version": "26.4",
-        "hash": "b18ec9edc4558bede4cfd1db2f1cd239208667d6deade865bd8685016f23a9a46e91e6a96de9cc9acffe237364d7327adbef8ba2445ae7f5217d4ef7d0f8ddf7",
-        "filesize": 2214129,
-        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/w99BTmsz/xaerominimap-fabric-26.4-26.6.3.jar",
-        "id": "w99BTmsz",
+        "upload_date": "2026-12-14T21:18:56.744852Z",
+        "version_name": "fabric-26.4-26.6.4",
+        "game_version": "26.4.1",
+        "hash": "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65",
+        "filesize": 2214130,
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/RtnsXSIr/xaerominimap-fabric-26.4-26.6.4.jar",
+        "id": "RtnsXSIr",
         "lock": false
       }
     },
@@ -52,7 +64,7 @@
         "filesize": 1127546,
         "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar",
         "id": "f3Fh91cl",
-        "lock": false
+        "lock": true
       }
     },
     "1u6JkXh5": {
@@ -66,7 +78,7 @@
         "depends_on": [],
         "upload_date": "2026-12-13T03:40:37.539644Z",
         "version_name": "7.4.7-beta-01",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "f7c8faf714137169540b0df4e81c8fa4b2220e8836de57649e4b50e6d308534b809f79225bacbf98685d1ca15997d0309d2a82c8c11cc064a7e0e2968a61bd3e",
         "filesize": 5188911,
         "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/Fgorsc3u/worldedit-mod-7.4.7-beta-01.jar",
@@ -87,7 +99,7 @@
         ],
         "upload_date": "2026-12-11T15:27:21.033268Z",
         "version_name": "3.0-26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "ad2e36628d2c1da1a34294c72fc551e7c81936486d4cdcb12405207a3dc87d30865d3ffc762a29755abb4d6c3e4137d3a9a63f9c908e75a16126a0347e4eb2f5",
         "filesize": 141268,
         "url": "https://cdn.modrinth.com/data/25psa7hI/versions/FpzXB1qA/phases-discord-rich-presence-3.0-26.4.jar",
@@ -108,7 +120,7 @@
         ],
         "upload_date": "2026-12-09T00:29:58.233788Z",
         "version_name": "3.3.16-fabric-26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "72f9e4978f178087095ec70f0465f3cb7bcd113e007a53daf485de42968719c1708eee36247e6975ffe22128c3fb2362edcf9f30a4f405d31e2c30b8b7ee22a9",
         "filesize": 686204,
         "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/FkjrJvB8/entity_model_features-3.3.16-26.4-fabric.jar",
@@ -134,7 +146,7 @@
         "filesize": 297068,
         "url": "https://cdn.modrinth.com/data/51shyZVL/versions/cBIRPdu5/moreculling-fabric-26.4-1.10.0-beta.1.jar",
         "id": "cBIRPdu5",
-        "lock": false
+        "lock": true
       }
     },
     "5ZwdcRci": {
@@ -148,7 +160,7 @@
         "depends_on": [],
         "upload_date": "2026-12-08T20:30:37.580887Z",
         "version_name": "1.18.0+26.4-fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "b17df2327e6053c9568cbee7bcd0f283b93f9520ebc70b5cfcd1499261ef8253d6216d932b1a288b561b2809c35804688df7f6948dae16f55a733d0b8be9895f",
         "filesize": 105392,
         "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0%2B26.4.jar",
@@ -169,7 +181,7 @@
         ],
         "upload_date": "2026-12-09T12:39:18.818331Z",
         "version_name": "2.5.1+26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "71e7245d40234a3f93ebc33e7fe7d4966effd25737c3ffd242ba6ea296e5c4b07de7f4dfc487f7c235ad133f73d0a0499943b647d1a726569ceba4203173cd4e",
         "filesize": 1009015,
         "url": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/ZZ3BTQw6/packed_packs-fabric-2.5.1%2B26.4.jar",
@@ -186,13 +198,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-12T17:48:18.489872Z",
-        "version_name": "fabric-2.6.28+26.4",
-        "game_version": "26.4",
-        "hash": "ad8445b4b1215b0c9ed72387d625da5f341555aced7c4f58863a868c6dd2817e8f49288f0f992e693498ff9684eac1bfa8fcdd6c26b41cb1f641c19b46490469",
-        "filesize": 5642394,
-        "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/jIagR3Ed/voicechat-fabric-2.6.28%2B26.4.jar",
-        "id": "jIagR3Ed",
+        "upload_date": "2026-12-17T16:19:41.339812Z",
+        "version_name": "fabric-2.6.28+26.4.1",
+        "game_version": "26.4.1",
+        "hash": "9abed9c7875b636b2d5876b2dd858037364cf55c85f1ef937e23596f582c0aa19f8f8cbe76923b594d52ce447547d79886846451ac4fc3e21ac450389d3ca1ac",
+        "filesize": 5691089,
+        "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/yAnufIxa/voicechat-fabric-2.6.28%2B26.4.1.jar",
+        "id": "yAnufIxa",
         "lock": false
       }
     },
@@ -207,7 +219,7 @@
         "depends_on": [],
         "upload_date": "2026-12-13T10:41:50.304597Z",
         "version_name": "26.4.173+fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1",
         "filesize": 1134145,
         "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar",
@@ -231,7 +243,7 @@
         "filesize": 340489,
         "url": "https://cdn.modrinth.com/data/A2QoLvZm/versions/2CDuJfuv/Better%20Ping%20Display%20Remake-26.4-.Deep_Freeze.1.7.0.jar",
         "id": "2CDuJfuv",
-        "lock": false
+        "lock": true
       }
     },
     "AANobbMI": {
@@ -245,32 +257,11 @@
         "depends_on": [],
         "upload_date": "2026-12-08T17:00:48.347208Z",
         "version_name": "mc26.4-0.9.4-fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
         "filesize": 2228088,
         "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
         "id": "Q5eO2uNw",
-        "lock": false
-      }
-    },
-    "AghHBZC5": {
-      "source": {
-        "Modrinth": "AghHBZC5"
-      },
-      "title": "Armor Hud",
-      "slug": "armor-hud",
-      "dependency": false,
-      "version": {
-        "depends_on": [
-          "P7dR8mSH"
-        ],
-        "upload_date": "2026-12-09T17:26:26.096647Z",
-        "version_name": "3.5.1+26.4-fabric",
-        "game_version": "26.4",
-        "hash": "93afc73b528d34a833c2eee5a67e875af8245092f16cac5eefddd94fa16047a641755d7519d83ad82886e7f46933d89d9f8e20e7eb33a9b1a9637a161a7bc940",
-        "filesize": 257440,
-        "url": "https://cdn.modrinth.com/data/AghHBZC5/versions/i2j4iU1k/armor_hud-fabric-3.5.1%2B26.4.jar",
-        "id": "i2j4iU1k",
         "lock": false
       }
     },
@@ -283,13 +274,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-09T00:03:59.516641Z",
-        "version_name": "7.2.9-fabric-26.4",
-        "game_version": "26.4",
-        "hash": "eeef5e8459e60e1002910b7708e7df11c9a90ea3410ef96cc26372e0f485816caa9673f598f3241f48d4e8ddc9541675b0a32d571502ddd3d6bd73b3d6b8fab2",
-        "filesize": 813289,
-        "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/qAMhn3ui/entity_texture_features-7.2.9-26.4-fabric.jar",
-        "id": "qAMhn3ui",
+        "upload_date": "2026-12-16T09:54:34.372906Z",
+        "version_name": "7.2.10-fabric-26.4",
+        "game_version": "26.4.1",
+        "hash": "171b86ef79768d5f7dda4aeae78770ce9fb9ce8f66bb2cd29f8b683e1c3ef2a6f6eb0b12d82c4b43653978631acbcdfbf4c7c3d64a5bc838ee55b646452dd140",
+        "filesize": 831071,
+        "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/LHoVj4ck/entity_texture_features-7.2.10-26.4-fabric.jar",
+        "id": "LHoVj4ck",
         "lock": false
       }
     },
@@ -306,7 +297,7 @@
         ],
         "upload_date": "2026-12-09T09:12:20.641160Z",
         "version_name": "mc26.4-2.2.9+fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "498a89b4135723721b315533414d7bf2518b11466752e95a4889af06212a80ffeda4d2eca2ccd5105221d5592ae2892d300b4d13f8ea1dfdc7bc9569a58294df",
         "filesize": 251176,
         "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Yswi3f0r/reeses-sodium-options-fabric-2.2.9%2Bmc26.4.jar",
@@ -335,14 +326,14 @@
           "P7dR8mSH",
           "1eAoo2KR"
         ],
-        "upload_date": "2026-12-12T22:04:54.669717Z",
-        "version_name": "3.6",
+        "upload_date": "2026-12-19T07:09:33.194143Z",
+        "version_name": "3.6.2",
         "game_version": "26.4",
-        "hash": "38b7b0fa36043d96f4dbaed8d24bf55263bfd8e21cf05de732052777e0587143bf758e2f276e2c3b8a16ab305c89ddc212d7ee1f15d432b8d71a05ddce9140c5",
-        "filesize": 303200,
-        "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/uw6aHNoB/skyboxify-3.6%2B26.4-fabric.jar",
-        "id": "uw6aHNoB",
-        "lock": false
+        "hash": "bbc3a3a25882d0f20dd51662cdaa32b390c7c70b7a017976a60012b80ec6afb4bf9e578fc3e53c1ca6e50b8398217d5f42d6fca6200a4baa4842da4576915c7e",
+        "filesize": 303198,
+        "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/CuWCmSA5/skyboxify-3.6.2%2B26.4-fabric.jar",
+        "id": "CuWCmSA5",
+        "lock": true
       }
     },
     "EsAfCjCV": {
@@ -352,7 +343,19 @@
       "title": "AppleSkin",
       "slug": "appleskin",
       "dependency": false,
-      "version": null
+      "version": {
+        "depends_on": [
+          "P7dR8mSH"
+        ],
+        "upload_date": "2026-12-18T00:33:53.245204Z",
+        "version_name": "3.0.10+mc26.4",
+        "game_version": "26.4.1",
+        "hash": "385a0142faf58f37a8c821ce3166a524ec21e6b86fc59cda02a142cab9b7f54206dddc59082f9524329727d56f5374f7b2c96eedd14099e642b525a53cec8212",
+        "filesize": 180431,
+        "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/isur8gjV/appleskin-fabric-mc26.4-3.0.10.jar",
+        "id": "isur8gjV",
+        "lock": false
+      }
     },
     "GcWjdA9I": {
       "source": {
@@ -363,13 +366,13 @@
       "dependency": true,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-09T22:58:37.054617Z",
-        "version_name": "0.31.0",
-        "game_version": "26.4",
-        "hash": "c820c4c5e34fd23f3d5de9b430af9dc82318fbfa222fef773e588f48fb4f1eb553f6ca8fe963fd21a3529423d60b52d068fa1e56f7308aed335461b88a89f583",
-        "filesize": 2150943,
-        "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/gWgYWYFw/malilib-fabric-26.4-0.31.0.jar",
-        "id": "gWgYWYFw",
+        "upload_date": "2026-12-18T00:48:32.263611Z",
+        "version_name": "0.31.1",
+        "game_version": "26.4.1",
+        "hash": "34db76420cf13c4fdd1bf5f6e4fbf135af2773f2e0a601364c4a1729e129572b134c1937c8b201eda5688d4420321002118e48434b145100be89f4ac746c04ac",
+        "filesize": 2165072,
+        "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/yh6oUbFh/malilib-fabric-26.4.1-0.31.1.jar",
+        "id": "yh6oUbFh",
         "lock": false
       }
     },
@@ -393,7 +396,7 @@
         "depends_on": [],
         "upload_date": "2026-12-02T13:36:17.580590Z",
         "version_name": "1.14.4+kotlin.2.5.0",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
         "filesize": 8344584,
         "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
@@ -423,7 +426,7 @@
         ],
         "upload_date": "2026-12-08T21:00:13.412612Z",
         "version_name": "2.6.0",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "22520f5f93104882520cf445ee37f83b0842f10794a2a3f6c6434bf701d1b5ec061126d6ffdc57055869deb6983d557f42488979817358f2216823deaab8cb97",
         "filesize": 37308,
         "url": "https://cdn.modrinth.com/data/L4pt5egz/versions/Nsbs578u/locator-heads-2.6.0.jar",
@@ -444,7 +447,7 @@
         ],
         "upload_date": "2026-12-08T16:32:17.882633Z",
         "version_name": "3.11.11",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "6939aea85bd6d643737c1b301359e8db23e561f8d76e225ff3e7d5673cbdcf52d5c6e16c9866a516203eef77685aed28d19ac172cab640022ab3bad017ce640c",
         "filesize": 189539,
         "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar",
@@ -465,7 +468,7 @@
         ],
         "upload_date": "2026-12-09T08:11:39.699431Z",
         "version_name": "1.12.8",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "d264a7bbf0083f2f2d4dbc9c44fd36682797574eb63bae874d326ca9d515ddc8d53ce7a050b3a26f71552908d14316a14e80b2e293d25234f147c236e308d19c",
         "filesize": 1869542,
         "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/I7yBq24r/notenoughanimations-fabric-1.12.8-mc26.4.jar",
@@ -486,7 +489,7 @@
         ],
         "upload_date": "2026-12-08T19:50:28.342810Z",
         "version_name": "1.12.3",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f",
         "filesize": 1525850,
         "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
@@ -505,13 +508,13 @@
         "depends_on": [
           "P7dR8mSH"
         ],
-        "upload_date": "2026-12-09T09:18:06.624428Z",
-        "version_name": "fabric-26.4-1.47.4",
-        "game_version": "26.4",
-        "hash": "776fbf66658cda49d550bc793c293c55135eeb727daa0ebd87f9a3815a137872d32c9739ba2a9afb6b88916454cc052f3006ec36f504f804e6a115fc9cc2fc55",
-        "filesize": 1478823,
-        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/sWIT96Fv/xaeroworldmap-fabric-26.4-1.47.4.jar",
-        "id": "sWIT96Fv",
+        "upload_date": "2026-12-14T21:19:36.789902Z",
+        "version_name": "fabric-26.4-1.47.5",
+        "game_version": "26.4.1",
+        "hash": "b1962ad227bedc3249bd0cf536f5b22f020a80eb8af15a7e2ed81a98842484723d93a78aab115a9d3933a01e683bcf7896e30f8a4e9b0a898228e08b2de32378",
+        "filesize": 1479621,
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/b2k8JmOb/xaeroworldmap-fabric-26.4-1.47.5.jar",
+        "id": "b2k8JmOb",
         "lock": false
       }
     },
@@ -530,7 +533,7 @@
         ],
         "upload_date": "2026-12-10T18:36:48.882442Z",
         "version_name": "0.0.17+26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "bbf36f61d19a6c632a0073eed2d7c418e2a8e4565c0234da843554f116475c4ef88b371daa639d34d71988f36747694e7953ba2768f52e6826d14a991f9faa37",
         "filesize": 108448,
         "url": "https://cdn.modrinth.com/data/OC1Ud2T4/versions/yf9lg3g6/schematicpreview-0.0.17%2B26.4.jar",
@@ -549,13 +552,13 @@
         "depends_on": [
           "AANobbMI"
         ],
-        "upload_date": "2026-12-08T21:00:45.249390Z",
-        "version_name": "1.4.1+mc26.4",
-        "game_version": "26.4",
-        "hash": "522129eae30d7c5b3be1b6ca3e32b9bb50c19a6c2e2fc5ab216e985790b11bf372942512cd575b40815fef64d1fd9f183a256c3adf2195cecdcdea0b5192ac72",
-        "filesize": 207969,
-        "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/nbakCsaz/bbe-fabric-1.4.1%2Bmc26.4.jar",
-        "id": "nbakCsaz",
+        "upload_date": "2026-12-19T21:45:46.467937Z",
+        "version_name": "1.5.0+mc26.4",
+        "game_version": "26.4.1",
+        "hash": "7fe060a27dc75ac6fca3235688a23136ad3a2d123b27ac30b2695a01c8fbc6c7a4fed5aed3185b2b74a393f8eb1cbb70442a3b3283153fd291dcdc1483a72d7a",
+        "filesize": 209869,
+        "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/a8z0ndV6/bbe-fabric-1.5.0%2Bmc26.4.jar",
+        "id": "a8z0ndV6",
         "lock": false
       }
     },
@@ -577,13 +580,13 @@
       "dependency": true,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-13T12:20:37.060118Z",
-        "version_name": "0.169.4+26.4.1",
-        "game_version": "26.4",
-        "hash": "534972c48259444158da088a6fa6fea6e6dc94c65063465f95735f92c420a92bd5f8a8bf089ded1cbddb6f17075b1c4127d17a472b5104f4159123bf47fa2fab",
-        "filesize": 1839490,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/KQPTsS3l/fabric-api-0.169.4%2B26.4.1.jar",
-        "id": "KQPTsS3l",
+        "upload_date": "2026-12-18T10:57:32.702029Z",
+        "version_name": "0.170.0+26.4.1",
+        "game_version": "26.4.1",
+        "hash": "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9",
+        "filesize": 1846790,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar",
+        "id": "ePTbzLyF",
         "lock": false
       }
     },
@@ -596,13 +599,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-08T19:00:37.244599Z",
-        "version_name": "0.3.0-alpha.0.10+26.4",
-        "game_version": "26.4",
-        "hash": "7fab90bbb9a0e9b7a68ecf239e727b36b9f205287be85f788462ebd173d1e7c76cc4c09a0989609b03a40fe42ddad3b766b52af2f4ac08f4565ef075e1e6cc02",
-        "filesize": 192495,
-        "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/819FoL1q/ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar",
-        "id": "819FoL1q",
+        "upload_date": "2026-12-17T17:09:29.163205Z",
+        "version_name": "0.3.0-alpha.0.11+26.4.1",
+        "game_version": "26.4.1",
+        "hash": "71f15fe2fa1227298a53c0c844fce034b355cd101c8dee0edc111b589e1ed876a3b71012767b14acedb62942b45458d124b7fa2ae4533c41985000efffa2eaf3",
+        "filesize": 192496,
+        "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/L9ECf5wf/ScalableLux-fabric-mc26.4.1-0.3.0-alpha.0.11-all.jar",
+        "id": "L9ECf5wf",
         "lock": false
       }
     },
@@ -617,13 +620,13 @@
         "depends_on": [
           "AANobbMI"
         ],
-        "upload_date": "2026-12-09T03:30:05.739249Z",
-        "version_name": "mc26.4-0.9.9+fabric",
-        "game_version": "26.4",
-        "hash": "6afeba4628febd30677dedad78aba5b8cf2752da4b5363107828ab48bc3ad9f2027a1bdd475b9a72cf31c1de29a6129fc317aad8fb0472064832ae0f5bd568df",
-        "filesize": 484374,
-        "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ay38rG5p/sodium-extra-fabric-0.9.9%2Bmc26.4.jar",
-        "id": "ay38rG5p",
+        "upload_date": "2026-12-18T01:57:57.594028Z",
+        "version_name": "mc26.4.1-0.9.10+fabric",
+        "game_version": "26.4.1",
+        "hash": "dadfdc81397fdf105a86660021f61a0c61fa92b3ffca4353926326a963be73ca28c4315348ccfab95653235596d16b29f42912a74035bf4c109dab4f686c93cc",
+        "filesize": 549467,
+        "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/tYzJ2H4y/sodium-extra-fabric-0.9.10%2Bmc26.4.1.jar",
+        "id": "tYzJ2H4y",
         "lock": false
       }
     },
@@ -636,12 +639,12 @@
       "dependency": false,
       "version": {
         "depends_on": [
-          "P7dR8mSH",
-          "Ha28R6CL"
+          "Ha28R6CL",
+          "P7dR8mSH"
         ],
         "upload_date": "2026-12-07T15:35:53.276960Z",
         "version_name": "1.8.8",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "93e9921db7214320f8d31e5f58982edb6ba71b6482ac72750e17d4c0c04e5d6c7391c3b9b6e1e321d3d04a43a9a0d874ce12c58effec763627ff7015d9c61964",
         "filesize": 2892402,
         "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/YQCd65rx/Resourcify%20%2826.4-fabric%29-1.8.8.jar",
@@ -660,7 +663,7 @@
         "depends_on": [],
         "upload_date": "2026-05-06T05:11:33.616099Z",
         "version_name": "1.0.7",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "588f843da5ad28ab1a9927b2f68358ec028b7e52d00d5a47b5f93c987748d69031d491682a6db8755c0e0c80b82a3ec8ff2513e315850bf38d66b620028f33e6",
         "filesize": 72280,
         "url": "https://cdn.modrinth.com/data/TNVjaBGX/versions/sL8bAD4m/JoinAutoSprintMod-1.0.7.jar",
@@ -677,13 +680,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-09T18:55:26.496831Z",
-        "version_name": "26.4",
-        "game_version": "26.4",
-        "hash": "527932f802bcc5398a4b9163109f51d6b09a4441dbad737a9ec23fca381bc29a86372128fb4fa42169133d0d0026f08d5e1784c0f5bd2f72cb3511d581e0f4c9",
-        "filesize": 1721178,
-        "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/njLz4gX0/fabric-carpet-26.4%2Bv261209.jar",
-        "id": "njLz4gX0",
+        "upload_date": "2026-12-19T17:10:53.188744Z",
+        "version_name": "26.4.1",
+        "game_version": "26.4.1",
+        "hash": "0c57e34ba36c529a62d82d309c4446a4a425b8637a8788aba54623f42d20c0ba3d76beeeb23e27475bf9d6b4cca34e4b180875173b00052865693c22729f3b88",
+        "filesize": 1723755,
+        "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/3vL3AIxh/fabric-carpet-26.4.1%2Bv261219.jar",
+        "id": "3vL3AIxh",
         "lock": false
       }
     },
@@ -700,7 +703,7 @@
         ],
         "upload_date": "2026-11-27T05:28:01.927266Z",
         "version_name": "1.2.0+26.2",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "e96ad3aa813ac5df0e84d60a25c968d6f1d332f3cfcb1db169f4fc487b183413d139c9d3e8c088ce2cc141acfc608a5c4582cee06736412a3bbff516197745d3",
         "filesize": 145461,
         "url": "https://cdn.modrinth.com/data/TnVRBsXO/versions/GV5JDWUa/compacting-1.2.0%2B26.2.jar",
@@ -719,13 +722,13 @@
         "depends_on": [
           "GcWjdA9I"
         ],
-        "upload_date": "2026-12-09T23:08:04.145856Z",
-        "version_name": "0.42.0",
-        "game_version": "26.4",
-        "hash": "69f066a5852cd207903296950e89bf700eb7e8f4c9488bddb19417755841b46fb33fa31a743b4fb5603cf0344ddf4a5be6f8a9a6109e37e36bfdea13656a6a49",
-        "filesize": 951687,
-        "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/LPgdar0Y/minihud-fabric-26.4-0.42.0.jar",
-        "id": "LPgdar0Y",
+        "upload_date": "2026-12-18T00:53:59.697585Z",
+        "version_name": "0.42.1",
+        "game_version": "26.4.1",
+        "hash": "91df3059d33518bffa54963a5252ea1987ad81039a5d37487eeb550a6aa2a2a1086adbf60a899018aade7bafd3530382983fb4adb56fc1576ca06cdf372580a5",
+        "filesize": 952170,
+        "url": "https://cdn.modrinth.com/data/UMxybHE8/versions/4GFB5dNX/minihud-fabric-26.4.1-0.42.1.jar",
+        "id": "4GFB5dNX",
         "lock": false
       }
     },
@@ -738,13 +741,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-08T18:55:41.864773Z",
-        "version_name": "0.4.2-alpha.0.159+26.4",
-        "game_version": "26.4",
-        "hash": "cd15c4396b1b947ce2979df2f17afee6fa7e40135ceb8268451b20bfd46432a4736860865da166a7acca41f234b1fe77016a2ff9d177124e54586791487dc4ae",
-        "filesize": 4691705,
-        "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/2OBXCS1e/c2me-fabric-mc26.4-0.4.2-alpha.0.159.jar",
-        "id": "2OBXCS1e",
+        "upload_date": "2026-12-21T17:19:40.881965Z",
+        "version_name": "0.4.2-alpha.0.172+26.4.1",
+        "game_version": "26.4.1",
+        "hash": "43facaafd1cb45eb61864c49c7c401ac73b578f999bd1e89e2e6f26bac464db39281e16919c25055b75e545a7a192d487d2df405c120242e4ac315ca9f4369f8",
+        "filesize": 4959575,
+        "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/80g85bW8/c2me-fabric-mc26.4.1-0.4.2-alpha.0.172.jar",
+        "id": "80g85bW8",
         "lock": false
       }
     },
@@ -757,13 +760,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-09T21:53:04.333775Z",
-        "version_name": "1.3.4",
-        "game_version": "26.4",
-        "hash": "27b23217ed6b7c9caec0c46f17235bd2e4d2c14d51f70c60785dc4ab3cb111028822114868dca23b2ec30ff1368399522139a74d76ce4c57e4430b2f0a83b664",
-        "filesize": 99387,
-        "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/yJAlTDN6/chat_heads-1.3.4-fabric-26.4.jar",
-        "id": "yJAlTDN6",
+        "upload_date": "2026-12-18T10:57:11.045731Z",
+        "version_name": "1.3.5",
+        "game_version": "26.4.1",
+        "hash": "5c49dda65b2dcee885fa3dd938ff9008a3ff6fa1a237f9c84f1ed7967e612a6941b1f56f386c638619d09ff1e0cfc27e562c1729d00f118500008855bf092fa3",
+        "filesize": 99384,
+        "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/m4bPmUZV/chat_heads-1.3.5-fabric-26.4.jar",
+        "id": "m4bPmUZV",
         "lock": false
       }
     },
@@ -793,7 +796,36 @@
       "title": "CalcMod",
       "slug": "calcmod",
       "dependency": false,
-      "version": null
+      "version": {
+        "depends_on": [],
+        "upload_date": "2026-12-21T02:33:26.174289Z",
+        "version_name": "1.6.1+fabric.26.4",
+        "game_version": "26.4.1",
+        "hash": "e522a389ce45175214047c0eb461091f836d38e4e8edecc752b0120433e29d2084ecd0c8a6ab2e67d82676585df483eda51b923c8c29292c91d40ab2ed78a7db",
+        "filesize": 655382,
+        "url": "https://cdn.modrinth.com/data/XoHTb2Ap/versions/tLDCFM6O/calcmod-1.6.1%2Bfabric.26.4.jar",
+        "id": "tLDCFM6O",
+        "lock": false
+      }
+    },
+    "Y8uFrUil": {
+      "source": {
+        "Modrinth": "Y8uFrUil"
+      },
+      "title": "ukulib",
+      "slug": "ukulib",
+      "dependency": false,
+      "version": {
+        "depends_on": [],
+        "upload_date": "2026-12-16T15:42:54.821858Z",
+        "version_name": "2.3.0+26.4-fabric",
+        "game_version": "26.4",
+        "hash": "14ed19e4435bad581b0ea9da77a163577ea302c937539235ed1493ff95afea60ff0575411069e0d8bbbd1a4dffd5ea6271d0148197175008ae0dd3f36c3f8ff7",
+        "filesize": 469169,
+        "url": "https://cdn.modrinth.com/data/Y8uFrUil/versions/TlU2wfsm/ukulib-fabric-2.3.0%2B26.4.jar",
+        "id": "TlU2wfsm",
+        "lock": true
+      }
     },
     "aru7gAyl": {
       "source": {
@@ -804,12 +836,12 @@
       "dependency": false,
       "version": {
         "depends_on": [
-          "9s6osm5g",
-          "P7dR8mSH"
+          "P7dR8mSH",
+          "9s6osm5g"
         ],
         "upload_date": "2026-06-16T17:57:11.773743Z",
         "version_name": "1.4.2-fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "b3f27600d5e846555f5f2c1d1f09e7ec0ed3c768e1abc0fdda35bed0cc2cabd85e08d96ae67a148d6e125057e0cf9d382f5690357e5a65e66a5586f97466f436",
         "filesize": 2522516,
         "url": "https://cdn.modrinth.com/data/aru7gAyl/versions/S3BqK7ib/screenshotcopy-fabric-1.4.2.jar",
@@ -828,13 +860,13 @@
         "depends_on": [
           "GcWjdA9I"
         ],
-        "upload_date": "2026-12-09T23:15:18.962966Z",
-        "version_name": "0.30.0",
-        "game_version": "26.4",
-        "hash": "67248457eacde4f0909a5950ed304dfa23aee6055542f3e433741be8bcb260bde0944c4062c4d658092622229ee4b1ae9cbc5637a95bc3c8874b0ffa1bff750b",
-        "filesize": 2027713,
-        "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/HY9kZb7x/litematica-fabric-26.4-0.30.0.jar",
-        "id": "HY9kZb7x",
+        "upload_date": "2026-12-19T20:09:52.987729Z",
+        "version_name": "0.30.2",
+        "game_version": "26.4.1",
+        "hash": "4a738bf8e59c8663ff98f24447506263bb10f259da98515dd9abc7c28f33db6648127929e884a9f7ca51eefd349d388b7976feded01a78b8e1a44453c627058f",
+        "filesize": 2043216,
+        "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/DjCTpnTQ/litematica-fabric-26.4.1-0.30.2.jar",
+        "id": "DjCTpnTQ",
         "lock": false
       }
     },
@@ -847,13 +879,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-11T02:06:47.276383Z",
+        "upload_date": "2026-12-18T00:58:51.665651Z",
         "version_name": "0.3.21",
-        "game_version": "26.4",
-        "hash": "125f0544a5bf6170c841570802b1f4855ee2f97621fb92757ef6e8163f8c552075c0cdab7c30ddc0a92784042e5b41567dcf617346c63a210a36e2243316f808",
-        "filesize": 671188,
-        "url": "https://cdn.modrinth.com/data/bfneejKo/versions/cSox2CYJ/syncmatica-fabric-26.4-0.3.21.jar",
-        "id": "cSox2CYJ",
+        "game_version": "26.4.1",
+        "hash": "2574724de1484bd0ccc71e187c90eaf43ec51c0a9a7a200bd357eeefbacb19002427d4a27a738d43ca36a5c551739825a1718babe856ecfb5f8a9c60c9d01972",
+        "filesize": 671174,
+        "url": "https://cdn.modrinth.com/data/bfneejKo/versions/5TumDbv6/syncmatica-fabric-26.4.1-0.3.21.jar",
+        "id": "5TumDbv6",
         "lock": false
       }
     },
@@ -868,7 +900,7 @@
         "depends_on": [],
         "upload_date": "2026-12-06T16:43:32.202642Z",
         "version_name": "3.3.0+26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "092b762b504baa51fa16a570571614574a496f689a6b7843b8081a41f558218d33b2ac9b0b46a8d281caa7040643b1d1899c796e6cb058055c50db00cfb83400",
         "filesize": 256414,
         "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar",
@@ -887,13 +919,13 @@
         "depends_on": [
           "P7dR8mSH"
         ],
-        "upload_date": "2026-12-10T03:19:36.956294Z",
+        "upload_date": "2026-12-19T06:29:21.910049Z",
         "version_name": "1.0.1",
-        "game_version": "26.4",
-        "hash": "76da654a14e2c81489cd8e2b781bbc0889191d28031c66bed92b50f2c74b56621afceba8250fb1b3cc8867dbc56e37c77aad9d94661856abbb2dd0572704ef88",
-        "filesize": 79814,
-        "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/94oAHeMG/Searchables-fabric-26.4-1.0.1.jar",
-        "id": "94oAHeMG",
+        "game_version": "26.4.1",
+        "hash": "6d49bef3231dc0f6dbb54ee2f18bb2642a496e591a973dba13117a1f0b039caab776c5bfd6019da34c98ae88d47e109686faac4b6743eaf2b9e41ddbe1567ca6",
+        "filesize": 79825,
+        "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/ttRU5elY/Searchables-fabric-26.4.1-1.0.1.jar",
+        "id": "ttRU5elY",
         "lock": false
       }
     },
@@ -917,7 +949,7 @@
         "filesize": 25471,
         "url": "https://cdn.modrinth.com/data/geGZinIB/versions/qa7qYb0J/combat-hitbox-1.0.11.jar",
         "id": "qa7qYb0J",
-        "lock": false
+        "lock": true
       }
     },
     "github:ThatCuteOne/IKWID": {
@@ -935,7 +967,7 @@
         "depends_on": [],
         "upload_date": "2026-09-24T15:13:25.503781203Z",
         "version_name": "1.0.0-mc26.3",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": null,
         "filesize": 69611,
         "url": "https://github.com/ThatCuteOne/IKWID/releases/download/1.0.0-mc26.3/ikwid-1.0.0-mc26.3.jar",
@@ -960,7 +992,7 @@
         ],
         "upload_date": "2026-12-13T14:38:53.765431722Z",
         "version_name": "v1.0.3-mc26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": null,
         "filesize": 1027413,
         "url": "https://github.com/ThatCuteOne/cuties-simple-zoom/releases/download/v1.0.3-mc26.4/cuties-simple-zoom-1.0.3-mc26.4.jar",
@@ -977,13 +1009,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-08T16:30:23.991630Z",
-        "version_name": "mc26.4-0.27.0-fabric",
-        "game_version": "26.4",
-        "hash": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6",
-        "filesize": 922379,
-        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
-        "id": "TeGISspc",
+        "upload_date": "2026-12-17T17:37:09.070141Z",
+        "version_name": "mc26.4-0.27.1-fabric",
+        "game_version": "26.4.1",
+        "hash": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a",
+        "filesize": 926695,
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar",
+        "id": "8yeb3Imo",
         "lock": false
       }
     },
@@ -999,13 +1031,13 @@
           "eXts2L7r",
           "P7dR8mSH"
         ],
-        "upload_date": "2026-12-09T04:56:48.527673Z",
-        "version_name": "22.0.0-rc.1",
-        "game_version": "26.4",
-        "hash": "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763",
-        "filesize": 897364,
-        "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
-        "id": "hlDwy5VJ",
+        "upload_date": "2026-12-19T11:15:50.758980Z",
+        "version_name": "22.0.0-rc.3",
+        "game_version": "26.4.1",
+        "hash": "98e752119c77a9bc2ff455edfff0c011ca7de94f3fc3121fb9cd397addb920d5d5196b64cd2d37f9ee87df4fa59a515b80ae58b7aa1a97e63554ce49b36e9db3",
+        "filesize": 897775,
+        "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar",
+        "id": "YGfRZrvk",
         "lock": false
       }
     },
@@ -1027,6 +1059,25 @@
         "filesize": 28224,
         "url": "https://cdn.modrinth.com/data/ncKjyGm3/versions/DtOJ3pPu/fadeless-2.1.0-26.4.jar",
         "id": "DtOJ3pPu",
+        "lock": true
+      }
+    },
+    "oKA8RI9m": {
+      "source": {
+        "Modrinth": "oKA8RI9m"
+      },
+      "title": "Stab Animation Restorer",
+      "slug": "stab-animation-restorer",
+      "dependency": false,
+      "version": {
+        "depends_on": [],
+        "upload_date": "2026-12-20T16:46:18.401003Z",
+        "version_name": "1.0.0",
+        "game_version": "26.4.1",
+        "hash": "df9e3f6e09461b2b66ec812e08a1246c862b1fdca59bfe218960d5497bebe5b99004edc9dd5953cb79c09394e49a922422a8f4f342ef8d0aa2034769cb722419",
+        "filesize": 15946,
+        "url": "https://cdn.modrinth.com/data/oKA8RI9m/versions/aEhoRWmQ/stab-animation-restorer-1.0.0.jar",
+        "id": "aEhoRWmQ",
         "lock": false
       }
     },
@@ -1043,7 +1094,7 @@
         ],
         "upload_date": "2026-12-05T20:10:13.637460Z",
         "version_name": "6.1.0",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "60f6dc6bd3578495a9b83a10f23e779ec1e596c25a54435421cae513824e29434f99b14fc28db33f5c7857778b1f205840bd54113dffaf4860292f588d1055aa",
         "filesize": 243469,
         "url": "https://cdn.modrinth.com/data/orXAsira/versions/eOhI1y1p/cape-provider-6.1.0.jar",
@@ -1062,13 +1113,34 @@
         "depends_on": [
           "P7dR8mSH"
         ],
-        "upload_date": "2026-12-08T16:48:59.192947Z",
-        "version_name": "1.3.17-fabric-mc26.4",
-        "game_version": "26.4",
-        "hash": "a129a3c11cbeb6d4d11763732eb144f424a29fee00e0eeb8fee6d591d7de178a20ab69a72d064fe1fe51d13386b428353b6759150e51869b78dfa4c5a25b0ce9",
-        "filesize": 960768,
-        "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/Mx7iBf9L/fusion-1.3.17-fabric-mc26.4.jar",
-        "id": "Mx7iBf9L",
+        "upload_date": "2026-12-18T00:39:22.623390Z",
+        "version_name": "1.3.18-fabric-mc26.4",
+        "game_version": "26.4.1",
+        "hash": "17731b61dc3b717956dbd1935aa8e283de45b166c7bb1cc7d9c16b8524b1db2f89fbec766f86aa33ae20d56ad5a60c3bf82d1e116a44567fbfc4e43d507b18fa",
+        "filesize": 960955,
+        "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/sQwyHCv2/fusion-1.3.18-fabric-mc26.4.jar",
+        "id": "sQwyHCv2",
+        "lock": false
+      }
+    },
+    "pu0BaLmL": {
+      "source": {
+        "Modrinth": "pu0BaLmL"
+      },
+      "title": "Riptide Shield Fix",
+      "slug": "riptide-shield-fix",
+      "dependency": false,
+      "version": {
+        "depends_on": [
+          "P7dR8mSH"
+        ],
+        "upload_date": "2026-12-14T05:08:19.591002Z",
+        "version_name": "1.1.0+26.3+B",
+        "game_version": "26.4.1",
+        "hash": "fbe9dd9eaec236df00aa5203be649d470bd045f44b3a7896b6709b9b74f0ed655580c487752f1356d40a9a8ba873064f357b5343a32a5055a31d9c23a8856630",
+        "filesize": 19211,
+        "url": "https://cdn.modrinth.com/data/pu0BaLmL/versions/yczpUtyr/riptideshieldfix-1.1.0%2B26.3%2BB.jar",
+        "id": "yczpUtyr",
         "lock": false
       }
     },
@@ -1085,7 +1157,7 @@
         ],
         "upload_date": "2026-12-13T14:35:30.802134Z",
         "version_name": "Fabric-MC26.4-v2.22.0",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "f19cc8a6bad6b508d8880ac385b3f04b60ef166b93757f8caafbe5bb111c29da251f0c760de91399ee9aa6c1106740ddd276410435e47898b8eb8bd833ad42a4",
         "filesize": 225986,
         "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/WLLkkqgS/NoChatReports-FABRIC-MC26.4-v2.22.0.jar",
@@ -1100,7 +1172,20 @@
       "title": "ModListMemory",
       "slug": "modlistmemory",
       "dependency": false,
-      "version": null
+      "version": {
+        "depends_on": [
+          "9s6osm5g",
+          "mOgUt4GM"
+        ],
+        "upload_date": "2026-12-14T20:53:51.624002Z",
+        "version_name": "1.105.0-beta.1+26.4",
+        "game_version": "26.4.1",
+        "hash": "64e05af29f1aa0154d49dcfc0be9d2f1a534d264960ce4cd863892aeee74332eeded88649e94d2972e727af3ca6659f52f82c0a40a4b34443318547a493f3417",
+        "filesize": 57016,
+        "url": "https://cdn.modrinth.com/data/qap5C41G/versions/hrFEpdmO/modlistmemory-fabric-1.105.0-beta.1%2B26.4.jar",
+        "id": "hrFEpdmO",
+        "lock": false
+      }
     },
     "s5pYJlew": {
       "source": {
@@ -1113,7 +1198,7 @@
         "depends_on": [],
         "upload_date": "2026-12-06T16:40:39.823896Z",
         "version_name": "1.8.0+26.4-rc-1",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "816f8a0ccdc05e9575ad4743823a1050fe668b9ea21719470a0c21c138ce5f2b857e25a8e73039d5c5dca0f2a6245ab14ef7da7033b38f971588330faed307eb",
         "filesize": 89664,
         "url": "https://cdn.modrinth.com/data/s5pYJlew/versions/xxIdYEb3/simpleupdatechecker-1.8.0%2B26.4-rc-1.jar",
@@ -1132,13 +1217,13 @@
         "depends_on": [
           "GcWjdA9I"
         ],
-        "upload_date": "2026-12-09T23:10:20.663109Z",
-        "version_name": "0.31.0",
-        "game_version": "26.4",
-        "hash": "f60b2a596dcaa085d73776f4f710ca9cd715701a7fe93d0e1fc62e87b6122f2ac770edbb027e9c8f80b81f6cfa045c4a2a2992f6e5d959b0e71ed14a6afbfaf3",
-        "filesize": 716692,
-        "url": "https://cdn.modrinth.com/data/t5wuYk45/versions/AjxhQesT/tweakeroo-fabric-26.4-0.31.0.jar",
-        "id": "AjxhQesT",
+        "upload_date": "2026-12-18T00:52:39.522943Z",
+        "version_name": "0.31.2",
+        "game_version": "26.4.1",
+        "hash": "84a45d81cc58578739d541cdee0a60ed5e0ce83e3d7d1d73b98b94c2d2f5eea686a8dd7e6fef0d22530814689f4352e741269b559ffe676ae13c9960124d3827",
+        "filesize": 711188,
+        "url": "https://cdn.modrinth.com/data/t5wuYk45/versions/LLXaatVp/tweakeroo-fabric-26.4.1-0.31.2.jar",
+        "id": "LLXaatVp",
         "lock": false
       }
     },
@@ -1151,13 +1236,13 @@
       "dependency": false,
       "version": {
         "depends_on": [],
-        "upload_date": "2026-12-12T11:08:16.262632Z",
-        "version_name": "1.11.0",
-        "game_version": "26.4",
-        "hash": "cea883de23aa7573e78b88dc816e119e2cb1ef567280d52c85fbe3823fe9a454e36492703e427cc6fb6c85d4abe361127ce32900304d0e324f4c05a73d4fc018",
-        "filesize": 22441,
-        "url": "https://cdn.modrinth.com/data/trr0scVt/versions/veTjcJNf/SmoothScrollingRefurbished%2B26.4-1.11.0.jar",
-        "id": "veTjcJNf",
+        "upload_date": "2026-12-15T12:18:38.516443Z",
+        "version_name": "1.11.1",
+        "game_version": "26.4.1",
+        "hash": "b20c329c544cb1da1f30d791e8a35f84cbe5d87bd200e1d3992d2c7ef55589c3b40d35c3df21c9d6c919cf003fd73cb4a1d0cc517f861fba154956a1af881742",
+        "filesize": 23094,
+        "url": "https://cdn.modrinth.com/data/trr0scVt/versions/f1xAbVsF/SmoothScrollingRefurbished%2B26.4-1.11.1.jar",
+        "id": "f1xAbVsF",
         "lock": false
       }
     },
@@ -1172,7 +1257,7 @@
         "depends_on": [],
         "upload_date": "2026-03-24T18:31:50.491773Z",
         "version_name": "9.0.0-fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
         "filesize": 72677,
         "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
@@ -1187,7 +1272,19 @@
       "title": "uku's Armor HUD",
       "slug": "ukus-armor-hud",
       "dependency": false,
-      "version": null
+      "version": {
+        "depends_on": [
+          "Y8uFrUil"
+        ],
+        "upload_date": "2026-12-17T10:40:15.264739Z",
+        "version_name": "0.15.0+mc26.4-fabric",
+        "game_version": "26.4",
+        "hash": "e7bf91db3180812c651d284a27b69f180f205c3e04fe71424cbd16b78fd7e33e997ff8c12050ff9a01a0535aadae0ae31245b145f8e6260ef1b8d3129421a2cf",
+        "filesize": 58203,
+        "url": "https://cdn.modrinth.com/data/wF189hn9/versions/30nb8nS2/ukus-armor-hud-fabric-0.15.0%2Bmc26.4.jar",
+        "id": "30nb8nS2",
+        "lock": true
+      }
     },
     "wdLuzzEP": {
       "source": {
@@ -1203,7 +1300,7 @@
         ],
         "upload_date": "2026-12-08T19:03:14.277689Z",
         "version_name": "3.2.3+Fabric",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "7be011d7dc04f1851f486027b76d3d9468179d553bcd00ad36c5cfb3b63a0fd60f6f02b16144b42ea5e4beadfa51e540d3e8dfea7f830b6a023ebb6016cc6c02",
         "filesize": 105990,
         "url": "https://cdn.modrinth.com/data/wdLuzzEP/versions/23ioFWTR/Gamma-Utils-Fabric-3.2.3%2Bmc26.4.jar",
@@ -1229,16 +1326,16 @@
       "dependency": false,
       "version": {
         "depends_on": [
-          "P7dR8mSH",
-          "fuuu3xnx"
+          "fuuu3xnx",
+          "P7dR8mSH"
         ],
-        "upload_date": "2026-12-10T04:28:35.121490Z",
-        "version_name": "26.4.3",
-        "game_version": "26.4",
-        "hash": "31a82f1b5879b6ff1e2bb7efafb575c8d6436b489caf2b8735a975fcc58f81787c0255b6f4f20471f65cf26d1de51abf92fbbd7bb685c864e6c37ee65a1b75cc",
-        "filesize": 87290,
-        "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/lHSh7lKA/Controlling-fabric-26.4-26.4.3.jar",
-        "id": "lHSh7lKA",
+        "upload_date": "2026-12-19T06:58:50.617595Z",
+        "version_name": "26.4.1",
+        "game_version": "26.4.1",
+        "hash": "f11a86c082f48e4304c92f50c8f4b8e038fbc1d249eac7b0364d6d3a88fde1e7a8cb3cacfe85b520ace52544f46e7cb04149594b963291dbcfae6ab26ac37398",
+        "filesize": 87288,
+        "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/JlOaVcRt/Controlling-fabric-26.4.1-26.4.1.jar",
+        "id": "JlOaVcRt",
         "lock": false
       }
     },
@@ -1255,7 +1352,7 @@
         ],
         "upload_date": "2026-12-08T17:39:39.585876Z",
         "version_name": "v1.0.1-26.4",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "673fc24a8a84e6865db1838ffc937d744fb229ef89c3d3d1863f42c55717ff72da0889f2f82b33c7fadeda0ec3e24fc8b78025f087cb7be9e833a2ca85bdb417",
         "filesize": 16078,
         "url": "https://cdn.modrinth.com/data/z7aJrQDe/versions/2xhpWKTu/small-buttons-repositioned-1.0.1.jar",
@@ -1276,7 +1373,7 @@
         ],
         "upload_date": "2026-12-09T20:44:45.421065Z",
         "version_name": "1.12.0",
-        "game_version": "26.4",
+        "game_version": "26.4.1",
         "hash": "808a7ae614e520031173907ba07765061f780d340feee845aa32f27bcec6b91f176a2ccfba26a5286f19bb602d7b58c720bd827e4bf53a57262efe7b948ce538",
         "filesize": 1897375,
         "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/FkP6Rsat/skinlayers3d-fabric-1.12.0-mc26.4.jar",

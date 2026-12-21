@@ -1,5 +1,2 @@
-# Adaptive 1.12.0-mc26.3
-- Add Syncmatica
-- Add SchematicPreview
-- fix version in update checker not getting updated
-- replace hide-experimental-warning with I know what im doing!
+# Adaptive 1.12.0-mc26.4.1-beta1
+- update to 26.4.1
